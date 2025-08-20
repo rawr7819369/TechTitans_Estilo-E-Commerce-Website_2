@@ -1,0 +1,299 @@
+/* Estilo Filipino Clothing - Responsive Styles */
+
+/* Extra Large Devices (1200px and up) */
+@media (min-width: 1200px) {
+    .container {
+        max-width: 1140px;
+    }
+    
+    .hero-section h1 {
+        font-size: 3.5rem;
+    }
+}
+
+/* Large Devices (992px and up) */
+@media (min-width: 992px) and (max-width: 1199px) {
+    .hero-section h1 {
+        font-size: 3rem;
+    }
+    
+    .product-card {
+        margin-bottom: 25px;
+    }
+}
+
+/* Medium Devices (768px and up) */
+@media (min-width: 768px) and (max-width: 991px) {
+    .hero-section {
+        padding: 60px 0;
+    }
+    
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero-section p {
+        font-size: 1.1rem;
+    }
+    
+    .navbar-nav {
+        text-align: center;
+    }
+    
+    .product-card {
+        margin-bottom: 20px;
+    }
+}
+
+/* Small Devices (576px and up) */
+@media (min-width: 576px) and (max-width: 767px) {
+    .hero-section {
+        padding: 50px 0;
+    }
+    
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+    
+    .hero-section p {
+        font-size: 1rem;
+    }
+    
+    .navbar-brand {
+        font-size: 1.3rem;
+    }
+    
+    .product-card {
+        margin-bottom: 15px;
+    }
+    
+    .cart-item {
+        padding: 15px;
+    }
+    
+    .cart-item img {
+        width: 60px;
+        height: 60px;
+    }
+}
+
+/* Extra Small Devices (less than 576px) */
+@media (max-width: 575px) {
+    .hero-section {
+        padding: 40px 0;
+    }
+    
+    .hero-section h1 {
+        font-size: 1.8rem;
+    }
+    
+    .hero-section p {
+        font-size: 0.9rem;
+    }
+    
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+    
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    
+    .product-card {
+        margin-bottom: 15px;
+    }
+    
+    .product-card-body {
+        padding: 15px;
+    }
+    
+    .product-title {
+        font-size: 1rem;
+    }
+    
+    .product-price {
+        font-size: 1.2rem;
+    }
+    
+    .cart-item {
+        padding: 10px;
+    }
+    
+    .cart-item img {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .btn {
+        padding: 8px 16px;
+        font-size: 0.9rem;
+    }
+    
+    .form-control {
+        padding: 10px 12px;
+        font-size: 0.9rem;
+    }
+    
+    .table {
+        font-size: 0.9rem;
+    }
+    
+    .table td, .table th {
+        padding: 8px 4px;
+    }
+    
+    .admin-content {
+        padding: 15px;
+    }
+    
+    .footer {
+        text-align: center;
+    }
+    
+    .footer .col-md-6 {
+        margin-bottom: 20px;
+    }
+}
+
+/* Navigation Responsive Adjustments */
+@media (max-width: 991px) {
+    .navbar-collapse {
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 8px;
+        margin-top: 10px;
+        padding: 15px;
+    }
+    
+    .navbar-nav .nav-link {
+        color: #fff !important;
+        padding: 10px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    
+    .navbar-nav .nav-link:last-child {
+        border-bottom: none;
+    }
+    
+    .dropdown-menu {
+        background: rgba(255, 255, 255, 0.9);
+        border: none;
+        border-radius: 8px;
+    }
+    
+    .dropdown-item {
+        color: #333 !important;
+    }
+}
+
+/* Admin Panel Responsive */
+@media (max-width: 767px) {
+    .admin-sidebar {
+        position: static;
+        min-height: auto;
+    }
+    
+    .admin-sidebar .nav-link {
+        padding: 10px 15px;
+        font-size: 0.9rem;
+    }
+    
+    .admin-content {
+        padding: 15px;
+    }
+    
+    .table-responsive {
+        font-size: 0.8rem;
+    }
+    
+    .card {
+        margin-bottom: 15px;
+    }
+}
+
+/* Form Responsive Adjustments */
+@media (max-width: 575px) {
+    .form-row {
+        margin-left: -5px;
+        margin-right: -5px;
+    }
+    
+    .form-row > .col,
+    .form-row > [class*="col-"] {
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+    
+    .form-group {
+        margin-bottom: 15px;
+    }
+    
+    .form-label {
+        font-size: 0.9rem;
+        margin-bottom: 5px;
+    }
+}
+
+/* Product Grid Responsive */
+@media (max-width: 767px) {
+    .product-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 15px;
+    }
+}
+
+@media (max-width: 575px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+}
+
+/* Cart Responsive */
+@media (max-width: 767px) {
+    .cart-summary {
+        margin-top: 20px;
+    }
+    
+    .cart-item {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .cart-item-details {
+        margin-top: 10px;
+    }
+}
+
+/* Checkout Responsive */
+@media (max-width: 767px) {
+    .checkout-form {
+        padding: 15px;
+    }
+    
+    .checkout-summary {
+        margin-top: 20px;
+        padding: 15px;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .navbar,
+    .footer,
+    .btn,
+    .admin-sidebar {
+        display: none !important;
+    }
+    
+    .main-content {
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    
+    .container {
+        max-width: none !important;
+        width: 100% !important;
+    }
+}
